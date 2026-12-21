@@ -7,6 +7,11 @@ on:
     paths-ignore:
       - 'kafka-aiven/**'
       - '.github/dependabot.yaml'
+  schedule:
+    # Rebuild if the Chainguard base image has changed. Apps sharing an e2e suite (kabal, klang) are 15 min apart.
+    - cron: '15 5 * * 1-5'
+      timezone: 'Europe/Oslo'
+  workflow_dispatch:
 
 jobs:
   build:
