@@ -108,6 +108,15 @@ repositories {
 }
 
 dependencies {
+    constraints {
+        implementation("org.xerial.snappy:snappy-java:1.1.10.12") {
+            because("CVE-2026-93451, CVE-2026-108106")
+        }
+        implementation("at.yawk.lz4:lz4-java:1.11.4") {
+            because("CVE-2026-106451")
+        }
+    }
+
     implementation("org.springframework.boot:spring-boot-starter-jetty")
     modules {
         module("org.springframework.boot:spring-boot-starter-tomcat") {
