@@ -3,8 +3,8 @@ package no.nav.klage.notifications.service
 import no.nav.klage.notifications.domain.DeadLetterMessage
 import no.nav.klage.notifications.dto.CreateNotificationEvent
 import no.nav.klage.notifications.util.getLogger
-import no.nav.klage.notifications.util.ourJacksonObjectMapper
 import org.springframework.stereotype.Service
+import tools.jackson.module.kotlin.jacksonObjectMapper
 import java.util.UUID
 
 @Service
@@ -15,7 +15,7 @@ class DLQReprocessingService(
     companion object {
         @Suppress("JAVA_CLASS_ON_COMPANION")
         private val logger = getLogger(javaClass.enclosingClass)
-        private val objectMapper = ourJacksonObjectMapper()
+        private val objectMapper = jacksonObjectMapper()
     }
 
     fun reprocessMessages() {

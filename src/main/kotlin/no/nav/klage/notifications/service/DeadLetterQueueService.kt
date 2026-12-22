@@ -3,10 +3,10 @@ package no.nav.klage.notifications.service
 import no.nav.klage.notifications.domain.DeadLetterMessage
 import no.nav.klage.notifications.repository.DeadLetterMessageRepository
 import no.nav.klage.notifications.util.getLogger
-import no.nav.klage.notifications.util.ourJacksonObjectMapper
 import org.apache.kafka.clients.consumer.ConsumerRecord
 import org.springframework.stereotype.Service
 import org.springframework.transaction.annotation.Transactional
+import tools.jackson.module.kotlin.jacksonObjectMapper
 import java.io.PrintWriter
 import java.io.StringWriter
 import java.time.LocalDateTime
@@ -20,7 +20,7 @@ class DeadLetterQueueService(
     companion object {
         @Suppress("JAVA_CLASS_ON_COMPANION")
         private val logger = getLogger(javaClass.enclosingClass)
-        private val objectMapper = ourJacksonObjectMapper()
+        private val objectMapper = jacksonObjectMapper()
     }
 
     fun sendToDeadLetterQueue(

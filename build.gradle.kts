@@ -9,7 +9,7 @@ val springMockkVersion = "5.0.1"
 val mockkVersion = "1.14.11"
 val klageAuthVersion = "0.4.0"
 val logstashVersion = "9.0"
-val springDocVersion = "3.1.1"
+val springDocVersion = "3.3.0"
 val shedlockVersion = "7.10.1"
 val otelVersion = "1.66.0"
 
@@ -136,7 +136,6 @@ dependencies {
     implementation("org.postgresql:postgresql")
     implementation("org.flywaydb:flyway-database-postgresql")
     implementation("com.zaxxer:HikariCP")
-    implementation("com.fasterxml.jackson.module:jackson-module-kotlin")
     implementation("tools.jackson.module:jackson-module-kotlin")
     implementation("org.jetbrains.kotlin:kotlin-reflect")
     implementation("net.logstash.logback:logstash-logback-encoder:$logstashVersion")
