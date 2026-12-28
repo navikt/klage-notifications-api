@@ -10,8 +10,8 @@ val mockkVersion = "1.14.13"
 val klageAuthVersion = "0.4.0"
 val logstashVersion = "9.0"
 val springDocVersion = "3.3.0"
-val shedlockVersion = "7.12.0"
-val otelVersion = "1.69.0"
+val shedlockVersion = "7.13.0"
+val otelVersion = "1.69.1"
 
 plugins {
     val kotlinVersion = "2.5.0"
